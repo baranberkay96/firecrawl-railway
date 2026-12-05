@@ -1,8 +1,8 @@
-# Firecrawl v2 Web Data API for AI — Railway template spec
+# Firecrawl Web Data API for AI — Railway template spec
 
 ## Listing
 
-- **Name:** Firecrawl v2 Web Data API for AI (LISTINGS.md name with the pinned major version inserted after the software name; Firecrawl tags releases `v2.x`)
+- **Name:** Firecrawl Web Data API for AI (LISTINGS.md name with the pinned major version inserted after the software name; Firecrawl tags releases `v2.x`)
 - **Description (79 chars):** Turn websites into clean markdown and JSON for LLMs. Self-hosted workers. (unchanged)
 - **Category:** AI/ML
 - **Tags:** firecrawl, web-scraping, crawler, markdown, llm, rag, playwright
